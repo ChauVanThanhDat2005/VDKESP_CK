@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESP32 Color Sorter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Color Sorting System</h1>
+        
+        <div class="status-panel">
+            <h2>Status</h2>
+            <p id="status">Disconnected</p>
+            <p id="ip"></p>
+        </div>
+
+        <div class="calibration-panel">
+            <h2>Calibration</h2>
+            <button onclick="calibrateWhite()">Calibrate White</button>
+            <button onclick="calibrateBlack()">Calibrate Black</button>
+            <p id="calibrationStatus"></p>
+        </div>
+
+        <div class="control-panel">
+            <h2>Control</h2>
+            <button onclick="startSystem()" class="btn-start">START</button>
+            <button onclick="stopSystem()" class="btn-stop">STOP</button>
+        </div>
+
+        <div class="display-panel">
+            <h2>Detected Color</h2>
+            <div id="colorBox" class="color-box"></div>
+            <p id="colorName">---</p>
+        </div>
+
+        <div class="sensor-panel">
+            <h2>Sensor Data</h2>
+            <div class="sensor-grid">
+                <div class="sensor-item">
+                    <label>Raw RGB:</label>
+                    <p id="rawRGB">R: --- G: --- B: ---</p>
+                </div>
+                <div class="sensor-item">
+                    <label>Normalized RGB (%):</label>
+                    <p id="normRGB">R: --- G: --- B: ---</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="chart-panel">
+            <h2>RGB Values</h2>
+            <canvas id="rgbChart"></canvas>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

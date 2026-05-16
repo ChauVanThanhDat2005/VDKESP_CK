@@ -1,0 +1,16 @@
+{
+    "C_Cpp.default.configurationProvider": "platformio",
+    "C_Cpp.intelliSenseEngine": "default",
+    "C_Cpp.intelliSenseEngineFallback": "enabled",
+    "C_Cpp.codeAnalysis.runAutomatically": false,
+    "python.defaultInterpreterPath": "${workspaceFolder}/.pio/penv/Scripts/python",
+    "python.linting.pylintEnabled": false,
+    "python.linting.flake8Enabled": true,
+    "python.linting.flake8Path": "${workspaceFolder}/.pio/penv/Scripts/flake8",
+    "[cpp]": {
+        "editor.defaultFormatter": "xaver.clang-format"
+    },
+    "[c]": {
+        "editor.defaultFormatter": "xaver.clang-format"
+    }
+}
